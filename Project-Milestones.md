@@ -13,7 +13,7 @@
 ## Phase 2
 | Milestone | Task | Exit Criteria | Target Date | Product |
 |:---------:|------| ------------- | ----------- | --------------- |
-|6|TA1-Task1 & 2-Connection of initial KB with cGENIE model code elements|Key elements of the cGENIE model are linked with high-precision to elements of the KB (created by our KBC model).| 05/2019 ||
+|6|TA1-Task1 & 2-Connection of initial KB with cGENIE model code elements|Key elements of the cGENIE model are linked with high-precision to elements of the KB (created by our KBC model).| 05/2019 |[Workshop report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/ASKE_Ph2_position_COSMOS.pdf)|
 |7|TA1-Task 1 & 2-Assessment of KBC system based on results from Milestone 6|Assessment report with detailed evaluation| 06/2019 ||
 |8|TA1-Task1-Update initial architecture and prototype-implementation of extraction methods for model metadata, Update initial architecture and develop methods for data extraction from tables/figures|Release design and prototype implementation of extraction methods| 06/2019 ||
 |9|TA1-Task1 & 2-Evaluation of model coupling to KB and proposing evaluation metrics|KB contributes to model parameterization and/or output evaluation| 08/2019 ||
