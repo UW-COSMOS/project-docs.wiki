@@ -1,6 +1,15 @@
 ## Phase 3 (in process)
 | Milestone | Task | Exit Criteria | Target Date | Product |
 |:---------:|------| ------------- | ----------- | --------------- |
+|1|Kickoff meeting (Virtual) and Initial Platform Integration Plans|Initial Platform Integration Plans| 08/2020 ||
+|2|Stakeholder workshop and Milestone Report|Milestone 1 Report| 09/2020 ||
+|3|Prototype platforms release, interim code release|Interim code release | 11/2020 ||
+|4|Stakeholder workshop, Interim platform demos, and Milestone Report| Demos & Milestone Report | 12/2020 ||
+|5|Joint PI/Stakeholder meeting, and Milestone Report |Milestone Report | 01/2021 ||
+|6|Updated Platform Integration Plan Report and schedule |Integration Plan Report and schedule | 02/2021 ||
+|7|Stakeholder meeting and Milestone report| Milestone Report | 04/2021 ||
+|8|Final platforms release and demos| Final platforms release & Demos | 06/2021 ||
+|9|Final code release and Final Report | Final Report| 07/2021 ||
 
 ## Phase 2 (completed)
 | Milestone | Task | Exit Criteria | Target Date | Product |
