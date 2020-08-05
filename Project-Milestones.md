@@ -1,16 +1,8 @@
-## Phase 1:
-
+## Phase 3 (in process)
 | Milestone | Task | Exit Criteria | Target Date | Product |
 |:---------:|------| ------------- | ----------- | --------------- |
-|1|TA1-Task1&2-Hardware and Infrastructure Deployment. Connect Fonduer, GDD, and Condor|Pipeline in place. Ready for document ingestion and initial classification. Report on architecture and methods.| 12/2018 | [Initial report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/ASKE_Dec2018.pdf)
-|2|TA1-Task1-Design and implementation of model extraction methods|Open-source release of Fonduer-based components for model extraction. Interim report on system.| 02/2019 | [Interim report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/milestone_2/interim_report.md) |
-|2|TA1-Task2-Design and implementation of table/figure extraction methods.| Open-source release of table and figure extraction methods. Interim report on system. | 02/2019 | [Interim report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/milestone_2/interim_report.md)|
-|3|TA1-Task1-Development and deployment of barebone KBC system| Open-source release of KBC system and deployment on GDD for continuous ingestion of relevant input documents. Phase 1 report.| 04/2019 | [Final report/code release](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/milestone_3)|
-|3|TA1-Task2-Refinement and deployment of table/figure extraction in GDD| Open-source release of table/figure methods and deployment in GDD for continuous ingestion of relevant input documents. Phase 1 report.| 04/2019 | [Final report/code release](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/milestone_3)|
-|3|TA1-Task1-Earth systems models KBC containing model specification| Release of barebone-KB (with model specification) from ingested documents. Assessment. Publication of system for Scientific models. | 04/2019 |[Final report/code release](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/milestone_3)|
-|3|TA1-Task2-Earth systems models KBC containing model tables/figures|Release of barebone-KB (with figures and tables) from ingested documents. Assessment. Publication of table/figure extraction system. | 04/2019 |[Final report/code release](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/milestone_3)|
 
-## Phase 2
+## Phase 2 (completed)
 | Milestone | Task | Exit Criteria | Target Date | Product |
 |:---------:|------| ------------- | ----------- | --------------- |
 |6|TA1-Task1 & 2-Connection of initial KB with cGENIE model code elements|Key elements of the cGENIE model are linked with high-precision to elements of the KB (created by our KBC model).| 05/2019 |[Prelim. fortran code ingestion](https://github.com/UW-COSMOS/Cosmos/tree/master/services/ingestion)|
@@ -22,3 +14,15 @@
 |12|TA1-Task1 & 2-Quantify pipeline rate, quantify KBC growth rate, evaluate KBC output (precision/recall) compare with SOTA, evaluate time to science|End-to-end system performance statistics and report| 12/2019 |[PI Meeting Report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/ASKE_PI_mtg_Dec_2019.pdf)|
 |13|TA1-Task1 & 2- Deployment of full KBC system for models & evaluation on cGENIE. <br><br>NB: Project pivoted to COVID-19 end-to-end response.|Release of finalized full KB for model specifications, deployment to GDD, and API for querying KB as-a-service. Final performance report| 03/2020|<li>[COVID-19 response report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/COSMOS-COVID19.pdf)<li>[Final Demo Presentation](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/ASKE_Final_Demo.pdf)</li><li>[Live COSMOS visualizer over COVID19 corpus](http://cosmos.wisc.edu/sets/covid/)</li><li>[Narration of interface functionality](https://www.youtube.com/watch?v=w69j2N75NEU)</li><li>[Code](https://github.com/UW-COSMOS/Cosmos)</li>|
 |14|TA1-Task1 & 2-Final report including architecture, algorithms, results, comparison with other methods and accuracy and generalizability assessment|Final code release and Phase 2 report documenting final architectures, algorithms, results, and assessments of robustness and generalizability| 07/2020 | <li>Dockerized end-to-end [COSMOS pipeline](https://github.com/UW-COSMOS/Cosmos) and documentation</li><li>[COVID19 demo data set](https://github.com/UW-COSMOS/Cosmos/tree/master/examples/covid) </li> |
+
+## Phase 1 (completed):
+
+| Milestone | Task | Exit Criteria | Target Date | Product |
+|:---------:|------| ------------- | ----------- | --------------- |
+|1|TA1-Task1&2-Hardware and Infrastructure Deployment. Connect Fonduer, GDD, and Condor|Pipeline in place. Ready for document ingestion and initial classification. Report on architecture and methods.| 12/2018 | [Initial report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/ASKE_Dec2018.pdf)
+|2|TA1-Task1-Design and implementation of model extraction methods|Open-source release of Fonduer-based components for model extraction. Interim report on system.| 02/2019 | [Interim report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/milestone_2/interim_report.md) |
+|2|TA1-Task2-Design and implementation of table/figure extraction methods.| Open-source release of table and figure extraction methods. Interim report on system. | 02/2019 | [Interim report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/milestone_2/interim_report.md)|
+|3|TA1-Task1-Development and deployment of barebone KBC system| Open-source release of KBC system and deployment on GDD for continuous ingestion of relevant input documents. Phase 1 report.| 04/2019 | [Final report/code release](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/milestone_3)|
+|3|TA1-Task2-Refinement and deployment of table/figure extraction in GDD| Open-source release of table/figure methods and deployment in GDD for continuous ingestion of relevant input documents. Phase 1 report.| 04/2019 | [Final report/code release](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/milestone_3)|
+|3|TA1-Task1-Earth systems models KBC containing model specification| Release of barebone-KB (with model specification) from ingested documents. Assessment. Publication of system for Scientific models. | 04/2019 |[Final report/code release](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/milestone_3)|
+|3|TA1-Task2-Earth systems models KBC containing model tables/figures|Release of barebone-KB (with figures and tables) from ingested documents. Assessment. Publication of table/figure extraction system. | 04/2019 |[Final report/code release](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/milestone_3)|
