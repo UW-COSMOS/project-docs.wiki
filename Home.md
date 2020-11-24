@@ -1,1 +1,1 @@
-Welcome to the project-docs wiki!
+Check out the pages listed on the right. Most information is in [Milestones and Reports page](https://github.com/UW-COSMOS/project-docs/wiki/Project-Milestones).
