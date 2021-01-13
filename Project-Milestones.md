@@ -4,7 +4,7 @@
 |1|Kickoff meeting (Virtual) and Initial Platform Integration Plans|Initial Platform Integration Plans| 08/2020 |[Kickoff Plenary slides](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/Phase3_Kickoff.pdf)|
 |2|Stakeholder workshop and Milestone Report|Milestone 1 Report| 10/2020 |[Progress report](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/phase3)|
 |3|Prototype platforms release, interim code release|Interim code release | 11/2020 |[COSMOS 0.2.0 release](https://github.com/UW-COSMOS/Cosmos)|
-|4|Stakeholder workshop, Interim platform demos, and Milestone Report| Demos & Milestone Report | 12/2020 ||
+|4|Stakeholder workshop, Interim platform demos, and Milestone Report| Demos & Milestone Report | 12/2020 |[Milestone report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/phase3/milestone_4_report.md)
 |5|Joint PI/Stakeholder meeting, and Milestone Report |Milestone Report | 01/2021 ||
 |6|Updated Platform Integration Plan Report and schedule |Integration Plan Report and schedule | 02/2021 ||
 |7|Stakeholder meeting and Milestone report| Milestone Report | 04/2021 ||
