@@ -7,7 +7,7 @@
 |4|Stakeholder workshop, Interim platform demos, and Milestone Report| Demos & Milestone 2 Report | 12/2020 |[Milestone report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/phase3/milestone_2_report.md)
 |5|Joint PI/Stakeholder meeting, and Milestone Report |Milestone 3 Report | 01/2021 |Primarily Live Demo, [Update Report](https://github.com/UW-COSMOS/project-docs/tree/master/presentations_reports/phase3)|
 |6|Updated Platform Integration Plan Report and schedule |Integration Plan Report and schedule | 02/2021 ||
-|7|Stakeholder meeting and Milestone report| Milestone Report | 04/2021 |[Milestone 4 report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/phase3/2021-March-PI-Meeting.pdf)|
+|7|Stakeholder meeting and Milestone report| Milestone Report | 04/2021 |[Milestone 4 report](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/phase3/milestone_4_report.md) and [PI presentation](https://github.com/UW-COSMOS/project-docs/blob/master/presentations_reports/phase3/2021-March-PI-Meeting.pdf)|
 |8|Final platforms release and demos| Final platforms release & Demos | 06/2021 ||
 |9|Final code release and Final Report | Final Report| 07/2021 ||
 
